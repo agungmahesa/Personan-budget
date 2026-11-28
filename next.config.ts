@@ -7,8 +7,9 @@ const nextConfig: NextConfig = {
   },
   async rewrites() {
     return [
-      // Live demo: the real BudgetFlow app running on sample data (public/live-demo.html)
-      { source: "/demo", destination: "/live-demo.html" },
+      // Live demo: the real BudgetFlow app on sample data. On the static Vercel deploy,
+      // /demo is served from public/demo/index.html; this rewrite covers `next start`.
+      { source: "/demo", destination: "/demo/index.html" },
     ];
   },
 };
